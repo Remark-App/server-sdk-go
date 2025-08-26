@@ -712,7 +712,7 @@ func (r *Room) OnSignalClientConnected(joinRes *livekit.JoinResponse) {
 	}
 }
 
-func (r *Room) OnDisconnect(reason DisconnectionReason) {
+func (r *Room) OnDisconnected(reason DisconnectionReason) {
 	r.callback.OnDisconnected()
 	r.callback.OnDisconnectedWithReason(reason)
 
